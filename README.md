@@ -4,7 +4,7 @@ A command-line Wordle game and solver, in French and English, built with [Quarku
 
 ## Requirements
 
-- Java 17+
+- Java 21+
 - Maven is not needed: use the bundled wrapper `./mvnw`
 
 ## Build & run
