@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-Wordle game + solver as a Quarkus/Picocli command-line app (Java 17, Lombok). Supports French and English word lists.
+Wordle game + solver as a Quarkus/Picocli command-line app (Java 21, Lombok). Supports French and English word lists.
 
 ## Commands
 
